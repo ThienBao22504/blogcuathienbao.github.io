@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>DOM on Blog của Thiên Bảo</title>
+        <link>http://localhost:1313/tags/dom/</link>
+        <description>Recent content in DOM on Blog của Thiên Bảo</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>vi</language>
+        <copyright>Nguyễn Phan Thiên Bảo</copyright>
+        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/dom/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>Làm việc với DOM trong JavaScript</title>
+        <link>http://localhost:1313/bai-viet/l%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-dom-trong-javascript/</link>
+        <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/bai-viet/l%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-dom-trong-javascript/</guid>
+        <description>&lt;h2 id=&#34;-dom-là-gì&#34;&gt;🌳 DOM là gì?
+&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;DOM (Document Object Model)&lt;/strong&gt; là cách trình duyệt biểu diễn trang HTML dưới dạng cây các đối tượng.&lt;/p&gt;
+&lt;p&gt;Mỗi phần tử HTML (như thẻ &lt;div&gt;, &lt;h1&gt;, &lt;p&gt;, …) được biểu diễn thành một node mà JavaScript có thể truy cập và thay đổi.&lt;/p&gt;
+&lt;h3 id=&#34;-ví-dụ&#34;&gt;🧩 Ví dụ:
+&lt;/h3&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
+&lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code&gt;&lt;span class=&#34;lnt&#34;&gt;1
+&lt;/span&gt;&lt;span class=&#34;lnt&#34;&gt;2
+&lt;/span&gt;&lt;span class=&#34;lnt&#34;&gt;3
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class=&#34;lntd&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-javascript&#34; data-lang=&#34;javascript&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;kr&#34;&gt;const&lt;/span&gt; &lt;span class=&#34;nx&#34;&gt;heading&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;nb&#34;&gt;document&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;querySelector&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;h1&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;);&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nx&#34;&gt;heading&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;textContent&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;Xin chào JavaScript!&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nx&#34;&gt;heading&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;style&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;color&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;s2&#34;&gt;&amp;#34;blue&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Trong ví dụ trên, JavaScript tìm thẻ &lt;h1&gt; trong trang, thay đổi nội dung của nó, và đổi màu chữ thành xanh dương.&lt;/p&gt;
+&lt;p&gt;Một số thao tác phổ biến với DOM:&lt;/p&gt;
+&lt;p&gt;Lấy phần tử: document.querySelector() hoặc getElementById()&lt;/p&gt;
+&lt;p&gt;Tạo phần tử mới: document.createElement(&amp;ldquo;div&amp;rdquo;)&lt;/p&gt;
+&lt;p&gt;Thay đổi nội dung: element.textContent = &amp;ldquo;Nội dung mới&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;Gắn sự kiện: element.addEventListener(&amp;ldquo;click&amp;rdquo;, handler)&lt;/p&gt;
+&lt;p&gt;👉 DOM cho phép bạn thao tác trực tiếp với giao diện, giúp trang web trở nên động và tương tác hơn.&lt;/p&gt;
+&lt;hr&gt;
+</description>
+        </item>
+        <item>
+        <title>Xử lý sự kiện (Event) trong JavaScript</title>
+        <link>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-s%E1%BB%B1-ki%E1%BB%87n-event-trong-javascript/</link>
+        <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-s%E1%BB%B1-ki%E1%BB%87n-event-trong-javascript/</guid>
+        <description>&lt;h2 id=&#34;xử-lý-sự-kiện-event-trong-javascript&#34;&gt;Xử lý sự kiện (Event) trong JavaScript
+&lt;/h2&gt;&lt;p&gt;Sự kiện (Event) là hành động xảy ra trong trình duyệt, chẳng hạn như người dùng nhấn nút, nhập văn bản hoặc di chuyển chuột.
+JavaScript cung cấp cơ chế “lắng nghe” sự kiện này để phản hồi tương ứng.&lt;/p&gt;
+&lt;h3 id=&#34;-ví-dụ-cơ-bản&#34;&gt;🖱️ Ví dụ cơ bản:
+&lt;/h3&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
+&lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code&gt;&lt;span class=&#34;lnt&#34;&gt;1
+&lt;/span&gt;&lt;span class=&#34;lnt&#34;&gt;2
+&lt;/span&gt;&lt;span class=&#34;lnt&#34;&gt;3
+&lt;/span&gt;&lt;span class=&#34;lnt&#34;&gt;4
+&lt;/span&gt;&lt;span class=&#34;lnt&#34;&gt;5
+&lt;/span&gt;&lt;span class=&#34;lnt&#34;&gt;6
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class=&#34;lntd&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-html&#34; data-lang=&#34;html&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;button&lt;/span&gt; &lt;span class=&#34;na&#34;&gt;id&lt;/span&gt;&lt;span class=&#34;o&#34;&gt;=&lt;/span&gt;&lt;span class=&#34;s&#34;&gt;&amp;#34;btn&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;Nhấn tôi&lt;span class=&#34;p&#34;&gt;&amp;lt;/&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;button&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;script&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;nb&#34;&gt;document&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;.&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;getElementById&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;btn&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;).&lt;/span&gt;&lt;span class=&#34;nx&#34;&gt;addEventListener&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;click&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;,&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;()&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;=&amp;gt;&lt;/span&gt; &lt;span class=&#34;p&#34;&gt;{&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;  &lt;span class=&#34;nx&#34;&gt;alert&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;(&lt;/span&gt;&lt;span class=&#34;s2&#34;&gt;&amp;#34;Bạn vừa nhấn nút!&amp;#34;&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;);&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;});&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;&lt;span class=&#34;p&#34;&gt;&amp;lt;/&lt;/span&gt;&lt;span class=&#34;nt&#34;&gt;script&lt;/span&gt;&lt;span class=&#34;p&#34;&gt;&amp;gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Khi người dùng nhấn nút, trình duyệt gọi hàm trong addEventListener.&lt;/p&gt;
+&lt;p&gt;Một số sự kiện phổ biến:&lt;/p&gt;
+&lt;p&gt;click: nhấn chuột&lt;/p&gt;
+&lt;p&gt;input: khi người dùng nhập dữ liệu vào ô input&lt;/p&gt;
+&lt;p&gt;submit: khi gửi form&lt;/p&gt;
+&lt;p&gt;keydown: khi nhấn phím&lt;/p&gt;
+&lt;p&gt;mouseover: khi rê chuột vào phần tử&lt;/p&gt;
+&lt;h3 id=&#34;-nhờ-cơ-chế-sự-kiện-trang-web-có-thể-phản-hồi-hành-động-của-người-dùng-một-cách-mượt-mà-tạo-trải-nghiệm-tương-tác-tốt-hơn&#34;&gt;👉 Nhờ cơ chế sự kiện, trang web có thể phản hồi hành động của người dùng một cách mượt mà, tạo trải nghiệm tương tác tốt hơn.
+&lt;/h3&gt;&lt;hr&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>API on Blog của Thiên Bảo</title>
+        <link>http://localhost:1313/tags/api/</link>
+        <description>Recent content in API on Blog của Thiên Bảo</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>vi</language>
+        <copyright>Nguyễn Phan Thiên Bảo</copyright>
+        <lastBuildDate>Wed, 22 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/api/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>REST vs GraphQL: So sánh và cách lựa chọn</title>
+        <link>http://localhost:1313/bai-viet/rest-vs-graphql-so-s%C3%A1nh-v%C3%A0-c%C3%A1ch-l%E1%BB%B1a-ch%E1%BB%8Dn/</link>
+        <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/bai-viet/rest-vs-graphql-so-s%C3%A1nh-v%C3%A0-c%C3%A1ch-l%E1%BB%B1a-ch%E1%BB%8Dn/</guid>
+        <description>&lt;h2 id=&#34;-rest-api&#34;&gt;⚙️ REST API
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;Mỗi endpoint tương ứng với tài nguyên (&lt;code&gt;/users&lt;/code&gt;, &lt;code&gt;/posts&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Sử dụng HTTP verb: GET, POST, PUT, DELETE.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-graphql&#34;&gt;⚡ GraphQL
+&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;Một endpoint duy nhất &lt;code&gt;/graphql&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Client có thể tự định nghĩa dữ liệu cần nhận.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-so-sánh&#34;&gt;🔍 So sánh:
+&lt;/h3&gt;&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Tiêu chí&lt;/th&gt;
+          &lt;th&gt;REST&lt;/th&gt;
+          &lt;th&gt;GraphQL&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Tối ưu dữ liệu&lt;/td&gt;
+          &lt;td&gt;Dư thừa&lt;/td&gt;
+          &lt;td&gt;Chính xác&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Triển khai&lt;/td&gt;
+          &lt;td&gt;Dễ dàng&lt;/td&gt;
+          &lt;td&gt;Phức tạp hơn&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;Học tập&lt;/td&gt;
+          &lt;td&gt;Dễ&lt;/td&gt;
+          &lt;td&gt;Cần thời gian&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;blockquote&gt;
+&lt;p&gt;💡 REST phù hợp dự án nhỏ, GraphQL mạnh ở hệ thống lớn cần tối ưu hiệu năng.&lt;/p&gt;
+&lt;/blockquote&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>

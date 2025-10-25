@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Blog của Thiên Bảo</title>
-        <link>http://localhost:1313/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/</link>
         <description>Recent content on Blog của Thiên Bảo</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>vi</language>
         <copyright>Nguyễn Phan Thiên Bảo</copyright>
-        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://thienbao22504.github.io/blogcuathienbao.github.io/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>Làm việc với DOM trong JavaScript</title>
-        <link>http://localhost:1313/bai-viet/l%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-dom-trong-javascript/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/l%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-dom-trong-javascript/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/l%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-dom-trong-javascript/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/l%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-dom-trong-javascript/</guid>
         <description>&lt;h2 id=&#34;-dom-là-gì&#34;&gt;🌳 DOM là gì?
 &lt;/h2&gt;&lt;p&gt;&lt;strong&gt;DOM (Document Object Model)&lt;/strong&gt; là cách trình duyệt biểu diễn trang HTML dưới dạng cây các đối tượng.&lt;/p&gt;
 &lt;p&gt;Mỗi phần tử HTML (như thẻ &lt;div&gt;, &lt;h1&gt;, &lt;p&gt;, …) được biểu diễn thành một node mà JavaScript có thể truy cập và thay đổi.&lt;/p&gt;
@@ -41,10 +41,10 @@
         </item>
         <item>
         <title>LocalStorage &amp; SessionStorage trong JavaScript</title>
-        <link>http://localhost:1313/bai-viet/localstorage-sessionstorage-trong-javascript/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/localstorage-sessionstorage-trong-javascript/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/localstorage-sessionstorage-trong-javascript/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/localstorage-sessionstorage-trong-javascript/</guid>
         <description>&lt;h2 id=&#34;localstorage--sessionstorage-trong-javascript&#34;&gt;LocalStorage &amp;amp; SessionStorage trong JavaScript
 &lt;/h2&gt;&lt;p&gt;Trình duyệt cung cấp hai công cụ giúp lưu trữ dữ liệu tạm thời mà không cần server:&lt;/p&gt;
 &lt;p&gt;•localStorage&lt;/p&gt;
@@ -93,10 +93,10 @@ SessionStorage chỉ tồn tại trong phiên làm việc (khi bạn đóng tab,
         </item>
         <item>
         <title>Module ES6 trong JavaScript: import &amp; export</title>
-        <link>http://localhost:1313/bai-viet/module-es6-trong-javascript-import-export/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/module-es6-trong-javascript-import-export/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/module-es6-trong-javascript-import-export/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/module-es6-trong-javascript-import-export/</guid>
         <description>&lt;h2 id=&#34;module-es6-trong-javascript-import--export&#34;&gt;Module ES6 trong JavaScript: import &amp;amp; export
 &lt;/h2&gt;&lt;p&gt;Khi dự án JavaScript lớn dần, việc chia nhỏ code thành các module là rất cần thiết.
 Từ ES6, JavaScript chính thức hỗ trợ cú pháp import và export để tổ chức code rõ ràng và tái sử dụng dễ dàng.&lt;/p&gt;
@@ -137,10 +137,10 @@ Từ ES6, JavaScript chính thức hỗ trợ cú pháp import và export để 
         </item>
         <item>
         <title>Xử lý sự kiện (Event) trong JavaScript</title>
-        <link>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-s%E1%BB%B1-ki%E1%BB%87n-event-trong-javascript/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/x%E1%BB%AD-l%C3%BD-s%E1%BB%B1-ki%E1%BB%87n-event-trong-javascript/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-s%E1%BB%B1-ki%E1%BB%87n-event-trong-javascript/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/x%E1%BB%AD-l%C3%BD-s%E1%BB%B1-ki%E1%BB%87n-event-trong-javascript/</guid>
         <description>&lt;h2 id=&#34;xử-lý-sự-kiện-event-trong-javascript&#34;&gt;Xử lý sự kiện (Event) trong JavaScript
 &lt;/h2&gt;&lt;p&gt;Sự kiện (Event) là hành động xảy ra trong trình duyệt, chẳng hạn như người dùng nhấn nút, nhập văn bản hoặc di chuyển chuột.
 JavaScript cung cấp cơ chế “lắng nghe” sự kiện này để phản hồi tương ứng.&lt;/p&gt;
@@ -176,10 +176,10 @@ JavaScript cung cấp cơ chế “lắng nghe” sự kiện này để phản 
         </item>
         <item>
         <title>Kiểm thử ứng dụng mạng bằng JUnit &amp; Testcontainers</title>
-        <link>http://localhost:1313/bai-viet/ki%E1%BB%83m-th%E1%BB%AD-%E1%BB%A9ng-d%E1%BB%A5ng-m%E1%BA%A1ng-b%E1%BA%B1ng-junit-testcontainers/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/ki%E1%BB%83m-th%E1%BB%AD-%E1%BB%A9ng-d%E1%BB%A5ng-m%E1%BA%A1ng-b%E1%BA%B1ng-junit-testcontainers/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/ki%E1%BB%83m-th%E1%BB%AD-%E1%BB%A9ng-d%E1%BB%A5ng-m%E1%BA%A1ng-b%E1%BA%B1ng-junit-testcontainers/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/ki%E1%BB%83m-th%E1%BB%AD-%E1%BB%A9ng-d%E1%BB%A5ng-m%E1%BA%A1ng-b%E1%BA%B1ng-junit-testcontainers/</guid>
         <description>&lt;h2 id=&#34;-giới-thiệu&#34;&gt;🧩 Giới thiệu
 &lt;/h2&gt;&lt;p&gt;Khi phát triển ứng dụng backend, ta cần kiểm thử trong môi trường gần thật nhất.&lt;/p&gt;
 &lt;h3 id=&#34;-dùng-testcontainers&#34;&gt;⚙️ Dùng Testcontainers
@@ -227,10 +227,10 @@ JavaScript cung cấp cơ chế “lắng nghe” sự kiện này để phản 
         </item>
         <item>
         <title>REST vs GraphQL: So sánh và cách lựa chọn</title>
-        <link>http://localhost:1313/bai-viet/rest-vs-graphql-so-s%C3%A1nh-v%C3%A0-c%C3%A1ch-l%E1%BB%B1a-ch%E1%BB%8Dn/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/rest-vs-graphql-so-s%C3%A1nh-v%C3%A0-c%C3%A1ch-l%E1%BB%B1a-ch%E1%BB%8Dn/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/rest-vs-graphql-so-s%C3%A1nh-v%C3%A0-c%C3%A1ch-l%E1%BB%B1a-ch%E1%BB%8Dn/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/rest-vs-graphql-so-s%C3%A1nh-v%C3%A0-c%C3%A1ch-l%E1%BB%B1a-ch%E1%BB%8Dn/</guid>
         <description>&lt;h2 id=&#34;-rest-api&#34;&gt;⚙️ REST API
 &lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;Mỗi endpoint tương ứng với tài nguyên (&lt;code&gt;/users&lt;/code&gt;, &lt;code&gt;/posts&lt;/code&gt;).&lt;/li&gt;
@@ -275,10 +275,10 @@ JavaScript cung cấp cơ chế “lắng nghe” sự kiện này để phản 
         </item>
         <item>
         <title>Spring Boot: Tạo RESTful API cơ bản</title>
-        <link>http://localhost:1313/bai-viet/spring-boot-t%E1%BA%A1o-restful-api-c%C6%A1-b%E1%BA%A3n/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/spring-boot-t%E1%BA%A1o-restful-api-c%C6%A1-b%E1%BA%A3n/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/spring-boot-t%E1%BA%A1o-restful-api-c%C6%A1-b%E1%BA%A3n/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/spring-boot-t%E1%BA%A1o-restful-api-c%C6%A1-b%E1%BA%A3n/</guid>
         <description>&lt;h2 id=&#34;-ví-dụ-api-đơn-giản&#34;&gt;🚀 Ví dụ API đơn giản
 &lt;/h2&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
 &lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;
@@ -312,10 +312,10 @@ JavaScript cung cấp cơ chế “lắng nghe” sự kiện này để phản 
         </item>
         <item>
         <title>Xử lý Bất đồng bộ trong JavaScript với Async/Await</title>
-        <link>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-b%E1%BA%A5t-%C4%91%E1%BB%93ng-b%E1%BB%99-trong-javascript-v%E1%BB%9Bi-async/await/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/x%E1%BB%AD-l%C3%BD-b%E1%BA%A5t-%C4%91%E1%BB%93ng-b%E1%BB%99-trong-javascript-v%E1%BB%9Bi-async/await/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-b%E1%BA%A5t-%C4%91%E1%BB%93ng-b%E1%BB%99-trong-javascript-v%E1%BB%9Bi-async/await/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/x%E1%BB%AD-l%C3%BD-b%E1%BA%A5t-%C4%91%E1%BB%93ng-b%E1%BB%99-trong-javascript-v%E1%BB%9Bi-async/await/</guid>
         <description>&lt;h2 id=&#34;-1-bất-đồng-bộ-là-gì&#34;&gt;🧠 1. Bất đồng bộ là gì?
 &lt;/h2&gt;&lt;p&gt;Trong JavaScript, bất đồng bộ (asynchronous) có nghĩa là một tác vụ có thể chạy trong nền (background) mà không chặn luồng chính (main thread).&lt;/p&gt;
 &lt;p&gt;➡️ Ví dụ: tải dữ liệu từ server, đọc file, hoặc setTimeout() đều là hàm bất đồng bộ.&lt;/p&gt;
@@ -431,10 +431,10 @@ JavaScript cung cấp cơ chế “lắng nghe” sự kiện này để phản 
         </item>
         <item>
         <title>Xử lý file trong JavaScript: FileReader &amp; Blob</title>
-        <link>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-file-trong-javascript-filereader-blob/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/x%E1%BB%AD-l%C3%BD-file-trong-javascript-filereader-blob/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-file-trong-javascript-filereader-blob/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/x%E1%BB%AD-l%C3%BD-file-trong-javascript-filereader-blob/</guid>
         <description>&lt;h2 id=&#34;-đọc-file-người-dùng-chọn&#34;&gt;📂 Đọc file người dùng chọn
 &lt;/h2&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
 &lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;
@@ -469,10 +469,10 @@ JavaScript cung cấp cơ chế “lắng nghe” sự kiện này để phản 
         </item>
         <item>
         <title>Xử lý JSON trong Java với Jackson</title>
-        <link>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-json-trong-java-v%E1%BB%9Bi-jackson/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/x%E1%BB%AD-l%C3%BD-json-trong-java-v%E1%BB%9Bi-jackson/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-json-trong-java-v%E1%BB%9Bi-jackson/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/x%E1%BB%AD-l%C3%BD-json-trong-java-v%E1%BB%9Bi-jackson/</guid>
         <description>&lt;h2 id=&#34;-ví-dụ&#34;&gt;🧱 Ví dụ
 &lt;/h2&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
 &lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;
@@ -497,10 +497,10 @@ JavaScript cung cấp cơ chế “lắng nghe” sự kiện này để phản 
         </item>
         <item>
         <title>Giới thiệu</title>
-        <link>http://localhost:1313/gi%E1%BB%9Bi-thi%E1%BB%87u/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/gi%E1%BB%9Bi-thi%E1%BB%87u/</link>
         <pubDate>Mon, 20 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/gi%E1%BB%9Bi-thi%E1%BB%87u/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/gi%E1%BB%9Bi-thi%E1%BB%87u/</guid>
         <description>&lt;p&gt;Xin chào 👋&lt;br&gt;
 Tôi là &lt;strong&gt;Nguyễn Phan Thiên Bảo&lt;/strong&gt;, sinh viên chuyên ngành &lt;strong&gt;Mạng máy tính&lt;/strong&gt;.&lt;br&gt;
 Tôi có niềm yêu thích với lập trình, đặc biệt là ngôn ngữ &lt;strong&gt;Java&lt;/strong&gt; và gần đây là &lt;strong&gt;JavaScript&lt;/strong&gt;.&lt;/p&gt;
@@ -519,26 +519,26 @@ Hugo cho phép tôi tự tay thiết kế blog mà không cần phụ thuộc v�
         </item>
         <item>
         <title>Archives</title>
-        <link>http://localhost:1313/archives/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/archives/</link>
         <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/archives/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/archives/</guid>
         <description></description>
         </item>
         <item>
         <title>Liên Kết Cá Nhân</title>
-        <link>http://localhost:1313/li%C3%AAn-k%E1%BA%BFt-c%C3%A1-nh%C3%A2n/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/li%C3%AAn-k%E1%BA%BFt-c%C3%A1-nh%C3%A2n/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/li%C3%AAn-k%E1%BA%BFt-c%C3%A1-nh%C3%A2n/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/li%C3%AAn-k%E1%BA%BFt-c%C3%A1-nh%C3%A2n/</guid>
         <description></description>
         </item>
         <item>
         <title>Search</title>
-        <link>http://localhost:1313/search/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/search/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/search/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/search/</guid>
         <description></description>
         </item>
         

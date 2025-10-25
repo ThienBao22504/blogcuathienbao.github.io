@@ -2,193 +2,193 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Tags on Blog của Thiên Bảo</title>
-        <link>http://localhost:1313/tags/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/</link>
         <description>Recent content in Tags on Blog của Thiên Bảo</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>vi</language>
         <copyright>Nguyễn Phan Thiên Bảo</copyright>
-        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://thienbao22504.github.io/blogcuathienbao.github.io/tags/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>DOM</title>
-        <link>http://localhost:1313/tags/dom/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/dom/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/dom/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/dom/</guid>
         <description></description>
         </item>
         <item>
         <title>ES6</title>
-        <link>http://localhost:1313/tags/es6/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/es6/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/es6/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/es6/</guid>
         <description></description>
         </item>
         <item>
         <title>Event</title>
-        <link>http://localhost:1313/tags/event/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/event/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/event/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/event/</guid>
         <description></description>
         </item>
         <item>
         <title>JavaScript</title>
-        <link>http://localhost:1313/tags/javascript/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/javascript/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/javascript/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/javascript/</guid>
         <description></description>
         </item>
         <item>
         <title>Module</title>
-        <link>http://localhost:1313/tags/module/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/module/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/module/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/module/</guid>
         <description></description>
         </item>
         <item>
         <title>Storage</title>
-        <link>http://localhost:1313/tags/storage/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/storage/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/storage/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/storage/</guid>
         <description></description>
         </item>
         <item>
         <title>Web</title>
-        <link>http://localhost:1313/tags/web/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/web/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/web/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/web/</guid>
         <description></description>
         </item>
         <item>
         <title>Web API</title>
-        <link>http://localhost:1313/tags/web-api/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/web-api/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/web-api/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/web-api/</guid>
         <description></description>
         </item>
         <item>
         <title>API</title>
-        <link>http://localhost:1313/tags/api/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/api/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/api/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/api/</guid>
         <description></description>
         </item>
         <item>
         <title>Async</title>
-        <link>http://localhost:1313/tags/async/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/async/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/async/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/async/</guid>
         <description></description>
         </item>
         <item>
         <title>File</title>
-        <link>http://localhost:1313/tags/file/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/file/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/file/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/file/</guid>
         <description></description>
         </item>
         <item>
         <title>GraphQL</title>
-        <link>http://localhost:1313/tags/graphql/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/graphql/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/graphql/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/graphql/</guid>
         <description></description>
         </item>
         <item>
         <title>Jackson</title>
-        <link>http://localhost:1313/tags/jackson/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/jackson/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/jackson/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/jackson/</guid>
         <description></description>
         </item>
         <item>
         <title>Java</title>
-        <link>http://localhost:1313/tags/java/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/java/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/java/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/java/</guid>
         <description></description>
         </item>
         <item>
         <title>JSON</title>
-        <link>http://localhost:1313/tags/json/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/json/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/json/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/json/</guid>
         <description></description>
         </item>
         <item>
         <title>JUnit</title>
-        <link>http://localhost:1313/tags/junit/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/junit/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/junit/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/junit/</guid>
         <description></description>
         </item>
         <item>
         <title>Networking</title>
-        <link>http://localhost:1313/tags/networking/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/networking/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/networking/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/networking/</guid>
         <description></description>
         </item>
         <item>
         <title>Promise</title>
-        <link>http://localhost:1313/tags/promise/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/promise/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/promise/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/promise/</guid>
         <description></description>
         </item>
         <item>
         <title>REST</title>
-        <link>http://localhost:1313/tags/rest/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/rest/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/rest/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/rest/</guid>
         <description></description>
         </item>
         <item>
         <title>REST API</title>
-        <link>http://localhost:1313/tags/rest-api/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/rest-api/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/rest-api/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/rest-api/</guid>
         <description></description>
         </item>
         <item>
         <title>Spring Boot</title>
-        <link>http://localhost:1313/tags/spring-boot/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/spring-boot/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/spring-boot/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/spring-boot/</guid>
         <description></description>
         </item>
         <item>
         <title>Testcontainers</title>
-        <link>http://localhost:1313/tags/testcontainers/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/testcontainers/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/testcontainers/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/testcontainers/</guid>
         <description></description>
         </item>
         <item>
         <title>Testing</title>
-        <link>http://localhost:1313/tags/testing/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/testing/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/tags/testing/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/testing/</guid>
         <description></description>
         </item>
         

@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Module on Blog của Thiên Bảo</title>
-        <link>http://localhost:1313/tags/module/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/module/</link>
         <description>Recent content in Module on Blog của Thiên Bảo</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>vi</language>
         <copyright>Nguyễn Phan Thiên Bảo</copyright>
-        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/module/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://thienbao22504.github.io/blogcuathienbao.github.io/tags/module/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>Module ES6 trong JavaScript: import &amp; export</title>
-        <link>http://localhost:1313/bai-viet/module-es6-trong-javascript-import-export/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/module-es6-trong-javascript-import-export/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/module-es6-trong-javascript-import-export/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/module-es6-trong-javascript-import-export/</guid>
         <description>&lt;h2 id=&#34;module-es6-trong-javascript-import--export&#34;&gt;Module ES6 trong JavaScript: import &amp;amp; export
 &lt;/h2&gt;&lt;p&gt;Khi dự án JavaScript lớn dần, việc chia nhỏ code thành các module là rất cần thiết.
 Từ ES6, JavaScript chính thức hỗ trợ cú pháp import và export để tổ chức code rõ ràng và tái sử dụng dễ dàng.&lt;/p&gt;

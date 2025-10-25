@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>REST API on Blog của Thiên Bảo</title>
-        <link>http://localhost:1313/tags/rest-api/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/rest-api/</link>
         <description>Recent content in REST API on Blog của Thiên Bảo</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>vi</language>
         <copyright>Nguyễn Phan Thiên Bảo</copyright>
-        <lastBuildDate>Wed, 22 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/rest-api/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Wed, 22 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://thienbao22504.github.io/blogcuathienbao.github.io/tags/rest-api/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>Spring Boot: Tạo RESTful API cơ bản</title>
-        <link>http://localhost:1313/bai-viet/spring-boot-t%E1%BA%A1o-restful-api-c%C6%A1-b%E1%BA%A3n/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/spring-boot-t%E1%BA%A1o-restful-api-c%C6%A1-b%E1%BA%A3n/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/spring-boot-t%E1%BA%A1o-restful-api-c%C6%A1-b%E1%BA%A3n/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/spring-boot-t%E1%BA%A1o-restful-api-c%C6%A1-b%E1%BA%A3n/</guid>
         <description>&lt;h2 id=&#34;-ví-dụ-api-đơn-giản&#34;&gt;🚀 Ví dụ API đơn giản
 &lt;/h2&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
 &lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;

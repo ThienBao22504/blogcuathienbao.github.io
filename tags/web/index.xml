@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Web on Blog của Thiên Bảo</title>
-        <link>http://localhost:1313/tags/web/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/web/</link>
         <description>Recent content in Web on Blog của Thiên Bảo</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>vi</language>
         <copyright>Nguyễn Phan Thiên Bảo</copyright>
-        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/web/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://thienbao22504.github.io/blogcuathienbao.github.io/tags/web/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>Làm việc với DOM trong JavaScript</title>
-        <link>http://localhost:1313/bai-viet/l%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-dom-trong-javascript/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/l%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-dom-trong-javascript/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/l%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-dom-trong-javascript/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/l%C3%A0m-vi%E1%BB%87c-v%E1%BB%9Bi-dom-trong-javascript/</guid>
         <description>&lt;h2 id=&#34;-dom-là-gì&#34;&gt;🌳 DOM là gì?
 &lt;/h2&gt;&lt;p&gt;&lt;strong&gt;DOM (Document Object Model)&lt;/strong&gt; là cách trình duyệt biểu diễn trang HTML dưới dạng cây các đối tượng.&lt;/p&gt;
 &lt;p&gt;Mỗi phần tử HTML (như thẻ &lt;div&gt;, &lt;h1&gt;, &lt;p&gt;, …) được biểu diễn thành một node mà JavaScript có thể truy cập và thay đổi.&lt;/p&gt;

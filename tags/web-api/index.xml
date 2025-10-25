@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Web API on Blog của Thiên Bảo</title>
-        <link>http://localhost:1313/tags/web-api/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/web-api/</link>
         <description>Recent content in Web API on Blog của Thiên Bảo</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>vi</language>
         <copyright>Nguyễn Phan Thiên Bảo</copyright>
-        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/web-api/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://thienbao22504.github.io/blogcuathienbao.github.io/tags/web-api/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>LocalStorage &amp; SessionStorage trong JavaScript</title>
-        <link>http://localhost:1313/bai-viet/localstorage-sessionstorage-trong-javascript/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/localstorage-sessionstorage-trong-javascript/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/localstorage-sessionstorage-trong-javascript/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/localstorage-sessionstorage-trong-javascript/</guid>
         <description>&lt;h2 id=&#34;localstorage--sessionstorage-trong-javascript&#34;&gt;LocalStorage &amp;amp; SessionStorage trong JavaScript
 &lt;/h2&gt;&lt;p&gt;Trình duyệt cung cấp hai công cụ giúp lưu trữ dữ liệu tạm thời mà không cần server:&lt;/p&gt;
 &lt;p&gt;•localStorage&lt;/p&gt;
@@ -61,10 +61,10 @@ SessionStorage chỉ tồn tại trong phiên làm việc (khi bạn đóng tab,
         </item>
         <item>
         <title>Xử lý file trong JavaScript: FileReader &amp; Blob</title>
-        <link>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-file-trong-javascript-filereader-blob/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/x%E1%BB%AD-l%C3%BD-file-trong-javascript-filereader-blob/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/x%E1%BB%AD-l%C3%BD-file-trong-javascript-filereader-blob/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/x%E1%BB%AD-l%C3%BD-file-trong-javascript-filereader-blob/</guid>
         <description>&lt;h2 id=&#34;-đọc-file-người-dùng-chọn&#34;&gt;📂 Đọc file người dùng chọn
 &lt;/h2&gt;&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
 &lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;

@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Pages on Blog của Thiên Bảo</title>
-        <link>http://localhost:1313/page/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/page/</link>
         <description>Recent content in Pages on Blog của Thiên Bảo</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>vi</language>
         <copyright>Nguyễn Phan Thiên Bảo</copyright>
-        <lastBuildDate>Mon, 20 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/page/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Mon, 20 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://thienbao22504.github.io/blogcuathienbao.github.io/page/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>Giới thiệu</title>
-        <link>http://localhost:1313/gi%E1%BB%9Bi-thi%E1%BB%87u/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/gi%E1%BB%9Bi-thi%E1%BB%87u/</link>
         <pubDate>Mon, 20 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/gi%E1%BB%9Bi-thi%E1%BB%87u/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/gi%E1%BB%9Bi-thi%E1%BB%87u/</guid>
         <description>&lt;p&gt;Xin chào 👋&lt;br&gt;
 Tôi là &lt;strong&gt;Nguyễn Phan Thiên Bảo&lt;/strong&gt;, sinh viên chuyên ngành &lt;strong&gt;Mạng máy tính&lt;/strong&gt;.&lt;br&gt;
 Tôi có niềm yêu thích với lập trình, đặc biệt là ngôn ngữ &lt;strong&gt;Java&lt;/strong&gt; và gần đây là &lt;strong&gt;JavaScript&lt;/strong&gt;.&lt;/p&gt;
@@ -31,26 +31,26 @@ Hugo cho phép tôi tự tay thiết kế blog mà không cần phụ thuộc v�
         </item>
         <item>
         <title>Archives</title>
-        <link>http://localhost:1313/archives/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/archives/</link>
         <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/archives/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/archives/</guid>
         <description></description>
         </item>
         <item>
         <title>Liên Kết Cá Nhân</title>
-        <link>http://localhost:1313/li%C3%AAn-k%E1%BA%BFt-c%C3%A1-nh%C3%A2n/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/li%C3%AAn-k%E1%BA%BFt-c%C3%A1-nh%C3%A2n/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/li%C3%AAn-k%E1%BA%BFt-c%C3%A1-nh%C3%A2n/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/li%C3%AAn-k%E1%BA%BFt-c%C3%A1-nh%C3%A2n/</guid>
         <description></description>
         </item>
         <item>
         <title>Search</title>
-        <link>http://localhost:1313/search/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/search/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/search/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/search/</guid>
         <description></description>
         </item>
         

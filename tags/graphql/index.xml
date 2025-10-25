@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>GraphQL on Blog của Thiên Bảo</title>
-        <link>http://localhost:1313/tags/graphql/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/graphql/</link>
         <description>Recent content in GraphQL on Blog của Thiên Bảo</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>vi</language>
         <copyright>Nguyễn Phan Thiên Bảo</copyright>
-        <lastBuildDate>Wed, 22 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/graphql/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Wed, 22 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://thienbao22504.github.io/blogcuathienbao.github.io/tags/graphql/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>REST vs GraphQL: So sánh và cách lựa chọn</title>
-        <link>http://localhost:1313/bai-viet/rest-vs-graphql-so-s%C3%A1nh-v%C3%A0-c%C3%A1ch-l%E1%BB%B1a-ch%E1%BB%8Dn/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/rest-vs-graphql-so-s%C3%A1nh-v%C3%A0-c%C3%A1ch-l%E1%BB%B1a-ch%E1%BB%8Dn/</link>
         <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/rest-vs-graphql-so-s%C3%A1nh-v%C3%A0-c%C3%A1ch-l%E1%BB%B1a-ch%E1%BB%8Dn/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/rest-vs-graphql-so-s%C3%A1nh-v%C3%A0-c%C3%A1ch-l%E1%BB%B1a-ch%E1%BB%8Dn/</guid>
         <description>&lt;h2 id=&#34;-rest-api&#34;&gt;⚙️ REST API
 &lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;Mỗi endpoint tương ứng với tài nguyên (&lt;code&gt;/users&lt;/code&gt;, &lt;code&gt;/posts&lt;/code&gt;).&lt;/li&gt;

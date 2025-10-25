@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Storage on Blog của Thiên Bảo</title>
-        <link>http://localhost:1313/tags/storage/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/tags/storage/</link>
         <description>Recent content in Storage on Blog của Thiên Bảo</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>vi</language>
         <copyright>Nguyễn Phan Thiên Bảo</copyright>
-        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/tags/storage/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 23 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://thienbao22504.github.io/blogcuathienbao.github.io/tags/storage/index.xml" rel="self" type="application/rss+xml" /><item>
         <title>LocalStorage &amp; SessionStorage trong JavaScript</title>
-        <link>http://localhost:1313/bai-viet/localstorage-sessionstorage-trong-javascript/</link>
+        <link>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/localstorage-sessionstorage-trong-javascript/</link>
         <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
         
-        <guid>http://localhost:1313/bai-viet/localstorage-sessionstorage-trong-javascript/</guid>
+        <guid>https://thienbao22504.github.io/blogcuathienbao.github.io/bai-viet/localstorage-sessionstorage-trong-javascript/</guid>
         <description>&lt;h2 id=&#34;localstorage--sessionstorage-trong-javascript&#34;&gt;LocalStorage &amp;amp; SessionStorage trong JavaScript
 &lt;/h2&gt;&lt;p&gt;Trình duyệt cung cấp hai công cụ giúp lưu trữ dữ liệu tạm thời mà không cần server:&lt;/p&gt;
 &lt;p&gt;•localStorage&lt;/p&gt;
